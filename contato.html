@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descarte Consciente - Contato</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">
+                <svg class="recycle-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M3 6H21" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M8 10V16" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M12 10V16" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M16 10V16" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="logo-text">Descarte Consciente</span>
+            </div>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link">Início</a>
+                <a href="onde-descartar.html" class="nav-link">Onde Descartar</a>
+                <a href="contato.html" class="nav-link active">Contato</a>
+                <a href="sobre.html" class="nav-link">Sobre</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="contact-icon-wrapper">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="L22 6L12 13L2 6" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <h1 class="contact-title">Contribua com a Comunidade</h1>
+            <p class="contact-subtitle">Conhece algum ponto de coleta? Compartilhe conosco e ajude outras pessoas!</p>
+        </section>
+
+        <section class="form-section">
+            <div class="container">
+                <div class="form-card">
+                    <h2 class="form-title">Sugira um Ponto de Coleta</h2>
+                    <p class="form-subtitle">Conhece algum local que aceita eletrônicos para reciclagem? Compartilhe conosco!</p>
+                    
+                    <form class="contact-form" id="suggestionForm">
+                        <div class="form-group">
+                            <label for="nome" class="form-label">Nome <span class="required">*</span></label>
+                            <input type="text" id="nome" name="nome" class="form-input" placeholder="Seu nome" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="seu@email.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="local" class="form-label">Nome do Local <span class="required">*</span></label>
+                            <input type="text" id="local" name="local" class="form-input" placeholder="Nome da empresa ou instituição" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="endereco" class="form-label">Endereço Completo <span class="required">*</span></label>
+                            <input type="text" id="endereco" name="endereco" class="form-input" placeholder="Rua, número, bairro, cidade" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="informacoes" class="form-label">Informações Adicionais</label>
+                            <textarea id="informacoes" name="informacoes" class="form-textarea" rows="5" placeholder="Horário de funcionamento, tipos de eletrônicos aceitos, etc."></textarea>
+                        </div>
+
+                        <button type="submit" class="submit-button">Enviar Sugestão</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <svg class="recycle-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6 2L3 6V20C3 20.5304 3.21071 21.0391 3.58579 21.4142C3.96086 21.7893 4.46957 22 5 22H19C19.5304 22 20.0391 21.7893 20.4142 21.4142C20.7893 21.0391 21 20.5304 21 20V6L18 2H6Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M3 6H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span class="logo-text">Descarte Consciente</span>
+            </div>
+            <p class="footer-text">Projeto Educacional - 2026</p>
+            <p class="footer-copyright">Sem fins comerciais. Todos os direitos reservados aos autores.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
